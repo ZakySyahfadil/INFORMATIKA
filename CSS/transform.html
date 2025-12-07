@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TRANSFORM</title>
+    <style>
+        div {
+            width: 200px;
+            height: 200px;
+            background-color: aqua;
+            margin: auto;
+            transition: 1s;
+        }
+
+        .satu:hover {
+            transform: scale(1.5);
+        }
+
+        .dua:hover {
+            transform: scaleX(1.5);
+        }
+
+        .tiga:hover {
+            transform: scaleY(1.5);
+        }
+
+        .bonus:hover {
+            background-color: aquamarine;
+            transform: scale(1.5) scaleX(1.5) scaleY(1.5);
+        }
+
+        /*===========*/
+        .pertama:hover {
+            transform: rotate(180deg);
+        }
+
+        .kedua:hover {
+            transform: rotateX(180deg);
+        }
+
+        .ketiga:hover {
+            transform: rotateY(180deg);
+        }
+
+        .spesial:hover {
+            background-color: aquamarine;
+            transform: rotate(180deg) rotateX(180deg) rotateY(180deg);
+        }
+
+        /*===========*/
+        .one:hover {
+            transform: skew(180deg);
+        }
+
+        .two:hover {
+            transform: skewX(180deg);
+        }
+
+        .three:hover {
+            transform: skewY(180deg);
+        }
+
+        .tambahan:hover {
+            background-color: aquamarine;
+            transform: skew(180deg) skewX(180deg) skewY(180deg);
+        }
+
+        /*===========*/
+        .ichi:hover {
+            transform: translate(300px);
+        }
+
+        .ni:hover {
+            transform: translateX(300px);
+        }
+
+        .san:hover {
+            transform: translateY(300px);
+        }
+
+        .gabung:hover {
+            background-color: aquamarine;
+            transform: translateX(-150px) translateY(-150px);
+        }
+
+        /*===========*/
+        .keren:hover {
+            background-color: blueviolet;
+            transform: scale(3) rotate(180deg);
+        }
+    </style>
+</head>
+
+<body>
+    <p>
+    <h1>
+        <center>SCALE</center>
+    </h1>
+    </p>
+    <div class="satu"></div> <br>
+    <div class="dua"></div> <br>
+    <div class="tiga"></div> <br>
+    <div class="bonus"></div> <br>
+    <hr>
+
+    <p>
+    <h1>
+        <center>ROTATE</center>
+    </h1>
+    </p>
+    <div class="pertama"></div><br>
+    <div class="kedua"></div><br>
+    <div class="ketiga"></div><br>
+    <div class="spesial"></div><br>
+    <hr>
+
+    <p>
+    <h1>
+        <center>SKEW</center>
+    </h1>
+    </p>
+    <div class="one"></div><br>
+    <div class="two"></div><br>
+    <div class="three"></div><br>
+    <div class="tambahan"></div><br>
+    <hr>
+
+    <p>
+    <h1>
+        <center>TRANSLATE</center>
+    </h1>
+    </p>
+    <div class="ichi"></div><br>
+    <div class="ni"></div><br>
+    <div class="san"></div><br>
+    <div class="gabung"></div><br>
+    <hr>
+
+    <p>
+    <h1>
+        <center>TAMBAHAN</center>
+    </h1>
+    </p>
+    <div class="keren"></div><br>
+    <hr>
+
+</body>
+
+</html>

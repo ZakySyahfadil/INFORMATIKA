@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKLAN PART 2</title>
+    <style>
+        .judul {
+            text-decoration: none;
+            color: grey;
+            cursor: default;
+        }
+
+        .bos {
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+
+        .overlay {
+            width: 0;
+            height: 0;
+            overflow: hidden;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: rgba(0, 0, 0, 0);
+            z-index: 999;
+            transition: .8s;
+            text-align: center;
+            padding: 200px 0px;
+        }
+
+        .overlay:target {
+            width: auto;
+            height: auto;
+            bottom: 0;
+            right: 0;
+            background: rgba(0, 0, 0, .7);
+        }
+
+        .overlay:target img {
+            animation: bergerak 1s;
+        }
+
+        .overlay .close {
+            font-family: arial;
+            font-weight: bold;
+            width: 30px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            color: white;
+            background-color: red;
+            border: 3px dashed black;
+            border-radius: 50%;
+            position: absolute;
+            top: 0px;
+            right: 0px;
+            text-decoration: none;
+        }
+
+        @keyframes bergerak {
+            0% {
+                transform: scale(0);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bos">
+        <a href="#iklan" class="judul">
+            <h1>
+                <center>HELLO WORLD</center>
+            </h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Saepe perferendis nam libero accusantium id
+                quidem,
+                doloremque officiis in dicta ipsam voluptas nihil? Consequatur tempore fugiat architecto. Ullam
+                incidunt
+                officiis quidem? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim sequi perspiciatis,
+                velit sapiente
+                beatae itaque perferendis, laborum expedita ullam laudantium quod quibusdam architecto asperiores.
+                Quo
+                sint ea
+                accusamus voluptatum pariatur repellat inventore officia optio, debitis ratione a aperiam odit
+                cumque
+                eius! Fugit
+                placeat dolor tempore, eius quasi incidunt, nesciunt cum excepturi ipsum soluta nulla iste maxime
+                minus
+                neque magni
+                sit voluptatum! In dolor optio aliquam illum laboriosam dolorum et fugiat distinctio ea sed!
+                Delectus
+                distinctio a
+                tempora incidunt enim. Quibusdam, nisi incidunt? Quo sit deserunt repellat neque. Obcaecati, modi!
+                Voluptatum fugit
+                dicta doloremque animi praesentium veritatis at officiis, voluptas quod.
+            </p>
+            <div class="overlay" id="iklan">
+                <a href="#" class="close">X</a>
+                <a href="sa">
+                    <img src="chad3.jpg" alt="gigachad">
+                </a>
+            </div>
+        </a>
+    </div>
+</body>
+
+</html>

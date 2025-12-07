@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>TRANSITION</title>
+    <style>
+        .kepala {
+            margin: 30px auto;
+            width: 1000px;
+            border: 5px black dotted;
+        }
+
+        .kotak {
+            margin: 5px 0px;
+            width: 200px;
+            height: 200px;
+            background-color: chartreuse;
+            text-align: center;
+            line-height: 200px;
+        }
+
+        .kepala:hover .kotak {
+            transform: rotate(720deg);
+            margin-left: 800px;
+        }
+
+        .satu {
+            transition: 3s ease;
+        }
+
+        .dua {
+            transition: 3s ease-in;
+        }
+
+        .tiga {
+            transition: 3s ease-out;
+        }
+
+        .empat {
+            transition: 3s ease-in-out;
+        }
+
+        .lima {
+            transition: 3s linear;
+        }
+
+        .enam {
+            transition: 3s cubic-bezier(0.33, -0.41, 0.71, 1.35);
+        }
+
+        /*===========*/
+        .head {
+            margin: 30px auto;
+            width: 1000px;
+            border: 5px black dotted;
+        }
+
+        .beda {
+            margin: 5px 0px;
+            width: 200px;
+            height: 200px;
+            background-color: darkmagenta;
+            transition: margin-left 4s, transform 3s 2s, background-color 500ms 2s;
+        }
+
+        .head:hover .beda {
+            transform: rotate(720deg);
+            margin-left: 800px;
+            background-color: darkseagreen;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="kepala">
+        <div class="kotak satu">ease</div>
+        <div class="kotak dua">ease-in</div>
+        <div class="kotak tiga">ease-out</div>
+        <div class="kotak empat">ease-in-out</div>
+        <div class="kotak lima">linear</div>
+        <div class="kotak enam">cubic-bezier</div>
+    </div>
+    <hr>
+
+    <div class="head">
+        <div class="beda"></div>
+    </div>
+</body>
+
+</html>

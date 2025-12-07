@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Belajar</string>
+    <string name="namaHello">Hello World</string>
+    <string name="sayHelloTextView">Hello %1$s</string>
+    <string-array name="nama">
+        <item>Zaky</item>
+        <item>Ahmad</item>
+        <item>Agus</item>
+    </string-array>
+</resources>

@@ -1,0 +1,341 @@
+/*belajar css*/
+body {
+	background: white;
+	background-image: url(gradien_thumb3.jpg);
+	background-repeat: repeat-x;
+}
+
+.ikut {
+	background-color: black;
+	width: 100px;
+	height: 100px;
+	position: sticky;
+	top: 0;
+	left: 100%;
+}
+
+
+.judul {
+	color: rgb(56, 6, 204);
+	text-align: center;
+	font-size: 45px;
+	font-family: arial, verdana, sans-serif;
+	font-variant: normal;
+	font-style: italic;
+	text-decoration: line-through;
+}
+
+
+.kelas1 {
+	background-color: lightgreen;
+}
+
+.kelas1 span {
+	background-color: blue;
+}
+
+.kelas2 {
+	background-color: lightsalmon;
+}
+
+
+.hello {
+	text-emphasis: '🔥';
+}
+
+.hello:link {
+	text-decoration: none;
+}
+
+.hello:hover {
+	color: darkgreen;
+	font-family: arial;
+	font-size: 20px;
+}
+
+.hello:active {
+	font-style: italic;
+}
+
+
+ul li a {
+	color: red;
+}
+
+
+li:nth-child(1n) a:hover {
+	color: blue;
+	font-size: 20px;
+	background-color: pink;
+	transition: .3s;
+}
+
+ul#spesial li:hover {
+	color: yellow;
+	font-size: 20px;
+}
+
+ul#spesial li.enak {
+	color: red;
+}
+
+.display {
+	background-color: lavender;
+	width: 200px;
+	height: 200px;
+	display: inline;
+}
+
+#blok,
+#h2,
+#paragraf {
+	background-color: lime;
+	color: seagreen;
+	width: 600px;
+	text-decoration: none;
+}
+
+#none {
+	color: magenta;
+	background-color: cyan;
+	text-decoration: none;
+}
+
+#gambar1 {
+	display: none;
+}
+
+#gambar2 {
+	width: 600px;
+}
+
+.satu {
+	width: 500px;
+	height: 500px;
+	background-color: powderblue;
+	text-align: center;
+}
+
+.dua {
+	width: 100%;
+	background-color: silver;
+}
+
+.tiga {
+	width: 50%;
+	background-color: darkviolet;
+}
+
+
+.overflow {
+	background-color: gold;
+	color: mediumvioletred;
+	width: 100%;
+	height: 50%;
+}
+
+.panjang {
+	width: 300px;
+	height: 300px;
+	background-color: forestgreen;
+	overflow: auto;
+}
+
+.world {
+	width: 300px;
+	height: 300px;
+	background-color: darkcyan;
+}
+
+.world::before {
+	content: "Hi, ";
+}
+
+.world::after {
+	content: " World";
+}
+
+
+.afbe {
+	background-color: #9105AD;
+	color: #6DFF1F;
+	text-decoration: none;
+}
+
+.gabung {
+	width: 100px;
+	height: 100px;
+	background-color: lightsalmon;
+	position: relative;
+	margin: 20px auto;
+}
+
+.gabung::before,
+.gabung::after {
+	content: "";
+	width: 30px;
+	height: 30px;
+	position: absolute;
+}
+
+.gabung::before {
+	top: -15px;
+	left: -15px;
+	background-color: navy;
+}
+
+.gabung::after {
+	bottom: -15px;
+	right: -15px;
+	background-color: powderblue;
+}
+
+.box {
+	background-color: #00FF9D;
+	color: #FFAE00;
+	text-decoration: none;
+}
+
+.shadow {
+	margin: 40px auto;
+	width: 300px;
+	height: 300px;
+	background-color: #C72EFF;
+	box-shadow: -15px 15px 8px rgba(0, 0, 0, 0.7);
+}
+
+.bayangan {
+	margin: auto;
+	margin-top: 140px;
+	margin-bottom: 40px;
+	width: 300px;
+	height: 300px;
+	background-color: #A22FEE;
+	box-shadow: 0px 40px 10px -20px rgba(0, 0, 0, 0.76);
+	transition: .3s;
+	border-radius: 5%;
+}
+
+.bayangan:hover {
+	margin-top: 100px;
+	box-shadow: 0px 90px 10px -50px rgba(0, 0, 0, 0.2);
+}
+
+.dalam {
+	margin: 40px auto;
+	width: 300px;
+	height: 300px;
+	background-color: #00AAFF;
+	box-shadow: inset 0px 0px 15px 5px rgba(0, 0, 0, 0.7);
+}
+
+.kotak {
+	margin: 40px auto;
+	width: 300px;
+	height: 300px;
+	background-color: darkviolet;
+	box-shadow: 0px 0px 0px 5px red,
+		0px 0px 0px 10px black,
+		0px 0px 0px 15px lime,
+		0px 0px 0px 20px salmon;
+	border-radius: 50%;
+}
+
+
+.sadao {
+	background-color: #698d92;
+	color: #3ffdb8;
+	text-decoration: none;
+}
+
+.text {
+	text-align: center;
+	font-size: 100px;
+	font-family: arial;
+	text-shadow: 5px 5px 10px blue,
+		-5px -5px 10px red;
+}
+
+.nama {
+	width: 360px;
+	margin: 50px auto;
+	padding-bottom: 30px;
+	padding-top: 30px;
+	text-align: center;
+	font-family: arial;
+	font-size: 6.5em;
+	font-weight: bold;
+	transition: .5s;
+	cursor: pointer;
+	border-radius: 20%;
+
+}
+
+.nama:hover {
+	text-shadow: -5px 5px 1px #003B46,
+		-10px 10px 1px #07575B,
+		-15px 15px 1px #66A5AD;
+}
+
+
+.gradient {
+	background-image: linear-gradient(#e567ae, #fb675a);
+	color: #a8e238;
+	text-decoration: none;
+}
+
+.gradiasi {
+	width: 600px;
+	height: 300px;
+	margin: 50px auto;
+	background-image: linear-gradient(lime, yellow, salmon);
+}
+
+.gradiasi2 {
+	width: 600px;
+	height: 300px;
+	margin: 50px auto;
+	background-image: linear-gradient(45deg, black, purple);
+}
+
+.gradiasi3 {
+	width: 600px;
+	height: 300px;
+	margin: 50px auto;
+	background-image: linear-gradient(to right, skyblue, maroon);
+}
+
+.gradiasi4 {
+	width: 600px;
+	height: 300px;
+	margin: 50px auto;
+	background-image: linear-gradient(90deg, blueviolet 60%, lightgreen 80%);
+}
+
+
+.palaradial {
+	background-color: khaki;
+	color: #205ff3;
+	text-decoration: none;
+}
+
+.radial {
+	width: 600px;
+	height: 300px;
+	margin: 50px auto;
+	background-image: radial-gradient(circle farthest-side at top, red, blue);
+}
+
+.font {
+	background-color: #66A5AD;
+	color: #0afd0e;
+	text-decoration: none;
+}
+
+.huruf {
+	font-family: "Alex Brush";
+}
+
+.foto {
+	text-align: center;
+}

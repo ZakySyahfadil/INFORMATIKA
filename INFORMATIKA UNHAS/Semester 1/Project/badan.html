@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seven Segment Display</title>
+    <link rel="stylesheet" href="hias.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="pertama">
+            <h1>Seven Segment Display</h1>
+            <h2>Sistem Digital</h2>
+        </div>
+
+        <br>
+        <div class="user-info">
+            <p>MUHAMMAD ZAKY SYAHFADIL ASSHIDIQ</p>
+            <p>D121241068</p>
+        </div>
+
+        <div class="seven-segment">
+            <div class="segment a"></div>
+            <div class="segment b"></div>
+            <div class="segment c"></div>
+            <div class="segment d"></div>
+            <div class="segment e"></div>
+            <div class="segment f"></div>
+            <div class="segment g"></div>
+        </div>
+        <input id="input-number" type="text" maxlength="1" placeholder="Enter 0-9">
+        <button onclick="displayNumber()">Display</button>
+        <div class="truth-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Segment</th>
+                        <th>A</th>
+                        <th>B</th>
+                        <th>C</th>
+                        <th>D</th>
+                        <th>E</th>
+                        <th>F</th>
+                        <th>G</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr id="truth-row">
+                        <td>Status</td>
+                        <td id="status-a">0</td>
+                        <td id="status-b">0</td>
+                        <td id="status-c">0</td>
+                        <td id="status-d">0</td>
+                        <td id="status-e">0</td>
+                        <td id="status-f">0</td>
+                        <td id="status-g">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

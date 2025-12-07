@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sticky Note</title>
+    <style>
+        .sticky-note {
+            width: 200px;
+            height: 200px;
+            background-color: #fffb8f;
+            padding: 15px;
+            font-family: 'Segoe UI', sans-serif;
+            box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
+            border: 1px solid #e0e0a0;
+            transform: rotate(-2deg);
+            position: relative;
+        }
+
+        .sticky-note::before {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #ccc;
+            border-radius: 50%;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        p {
+            background-color: #e0e0a0;
+            height: 500px;
+            width: 400px;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="position: sticky; top: 0; background: yellow; padding: 10px;">
+        Aku lengket di atas saat kamu scroll!
+    </div>
+
+    <div class="sticky-note">
+        Catatan penting:
+        <br><br>
+        - Kerjakan PR
+        - Rapat jam 15:00
+        - Beli kopi
+    </div>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid, quod quam nulla consectetur ipsa voluptatibus
+        culpa quae ut. Quidem ipsum eveniet cumque dolores iure natus totam corporis in laboriosam ab. Lorem, ipsum
+        dolor sit amet consectetur adipisicing elit. Sit eligendi doloremque cupiditate deleniti voluptatibus,
+        voluptatum at neque obcaecati dolores optio dolor expedita possimus rem placeat, a hic, quo ex vitae.lorem Lorem
+        ipsum dolor sit amet consectetur, adipisicing elit. Veniam reprehenderit explicabo illum accusamus perferendis
+        consequatur rem amet officiis iusto corrupti vitae, maxime, ut ipsum temporibus nesciunt sed, illo nemo ipsa.
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo quasi nulla esse vel cumque sunt recusandae
+        quisquam, perspiciatis, aspernatur, voluptatem a inventore quibusdam magnam aliquid ullam nobis atque dolore
+        porro!lorem</p>
+</body>
+
+</html>

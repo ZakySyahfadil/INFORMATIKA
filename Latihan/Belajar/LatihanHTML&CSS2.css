@@ -1,0 +1,260 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+	display: block;
+}
+
+body {
+	line-height: 1;
+}
+
+ol,
+ul {
+	list-style: none;
+}
+
+blockquote,
+q {
+	quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+	content: '';
+	content: none;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.cf:before,
+.cf:after {
+	content: " ";
+	/* 1 */
+	display: table;
+	/* 2 */
+}
+
+.cf:after {
+	clear: both;
+}
+
+.cf {
+	*zoom: 1;
+}
+
+/*BATAS*/
+
+
+
+body {
+	font: 16px/28px arial, sans-serif;
+	background-image: url(swis4.jpg);
+	background-repeat: no-repeat;
+	position: fixed;
+}
+
+.silang {
+	width: 30px;
+	height: 30px;
+	background-color: red;
+	text-align: center;
+	line-height: 30px;
+	border: 3px solid black;
+	border-radius: 30%;
+	position: relative;
+	cursor: pointer;
+}
+
+.silang button {
+	cursor: pointer;
+	border: none;
+	background-color: red;
+	color: white;
+	font-weight: bold;
+	font-size: large;
+}
+
+.kurung {
+	width: 1024px;
+	height: 768px;
+	position: relative;
+}
+
+.utama {
+	position: absolute;
+	top: 1%;
+	left: 40%;
+}
+
+.kotak {
+	background-color: rgba(255, 255, 255, .7);
+	position: relative;
+	width: 500px;
+	border-radius: 100px;
+}
+
+.inti {
+	width: 300px;
+	height: 100px;
+	margin: auto;
+	padding-top: 20px;
+	text-align: center;
+	font-size: 50px;
+	font-weight: bold;
+	cursor: default;
+}
+
+.text {
+	font-weight: bold;
+	margin-right: 47px;
+	margin-left: 27px;
+	margin-bottom: 20px;
+	cursor: default;
+}
+
+.password {
+	font-weight: bold;
+	margin-right: 47px;
+	margin-left: 27px;
+	margin-bottom: 20px;
+	cursor: default;
+}
+
+input {
+	width: 100%;
+	margin: 2px;
+	padding: 8px;
+	border: none;
+	border-radius: 10px;
+	border: 2px solid black;
+	cursor: text;
+}
+
+.pencet {
+	width: 350px;
+	margin: auto;
+	background-color: rgba(135, 206, 235, 0.7);
+	border: none;
+	position: relative;
+	left: 15%;
+	padding: 8px;
+	font-size: 17px;
+	font-weight: bold;
+	border-radius: 20px;
+	cursor: pointer;
+}
+
+.pencet:hover {
+	background-color: rgba(0, 255, 255, 0.7);
+	font-size: 20px;
+}
+
+.lupa {
+	width: 150px;
+	height: 200px;
+	font-size: 14px;
+	position: relative;
+	left: 40%;
+}

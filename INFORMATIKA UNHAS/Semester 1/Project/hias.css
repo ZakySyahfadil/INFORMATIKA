@@ -1,0 +1,147 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+body {
+    background-image: url(download.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+.pertama {
+    background-color: antiquewhite;
+}
+
+.user-info {
+    font-size: 20px;
+    font-weight: bold;
+    cursor: default;
+    background-color: antiquewhite;
+}
+
+.seven-segment {
+    position: relative;
+    width: 100px;
+    height: 200px;
+    margin: 0 auto 20px;
+    background-color: black;
+}
+
+.segment {
+    position: absolute;
+    background-color: gray;
+    transition: background-color 0.3s;
+}
+
+.segment.on {
+    background-color: red;
+}
+
+.a {
+    top: 5px;
+    left: 10px;
+    width: 80px;
+    height: 15px;
+}
+
+.b {
+    top: 10px;
+    right: 5px;
+    width: 15px;
+    height: 80px;
+}
+
+.c {
+    bottom: 10px;
+    right: 5px;
+    width: 15px;
+    height: 80px;
+}
+
+.d {
+    bottom: 5px;
+    left: 10px;
+    width: 80px;
+    height: 15px;
+}
+
+.e {
+    bottom: 10px;
+    left: 5px;
+    width: 15px;
+    height: 80px;
+}
+
+.f {
+    top: 10px;
+    left: 5px;
+    width: 15px;
+    height: 80px;
+}
+
+.g {
+    top: 92px;
+    left: 10px;
+    width: 80px;
+    height: 15px;
+}
+
+input {
+    width: 50px;
+    padding: 5px;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 2px solid;
+}
+
+button:hover {
+    background-color: #00ff7b;
+    transition: 1s;
+    border: 3px solid;
+}
+
+.truth-table {
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table,
+th,
+td {
+    border: 2px solid #ccc;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: center;
+    background-color: aqua;
+}
+
+th {
+    background-color: #e6ea00;
+}

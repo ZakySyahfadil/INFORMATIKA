@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>POSITION</title>
+	<style>
+		div {
+			width: 200px;
+			height: 200px;
+		}
+
+		.satu {
+			background-color: mediumvioletred;
+		}
+
+		.dua {
+			background-color: darkslategray;
+			position: relative;
+			top: 30px;
+			left: 15px;
+		}
+
+		.tiga {
+			background-color: limegreen;
+		}
+
+		/*===========*/
+
+		.kepala {
+			height: 600px;
+			width: 700px;
+			border: 5px solid black;
+			position: relative;
+			margin: auto;
+		}
+
+		.sd,
+		.smp,
+		.sma,
+		.smk {
+			margin: auto;
+		}
+
+		.sd {
+			background-color: tomato;
+		}
+
+		.smp {
+			background-color: forestgreen;
+			position: absolute;
+			right: 0px;
+			top: 0px;
+		}
+
+		.sma {
+			background-color: skyblue;
+		}
+
+		.smk {
+			background-color: black;
+			top: 0px;
+		}
+
+		/*===========*/
+
+
+		.fix {
+			background-color: navy;
+			position: fixed;
+			height: 20px;
+			width: 100%;
+			right: 0px;
+			top: 0px;
+		}
+
+		.kil {
+			font-size: 80px;
+		}
+
+		/*===========*/
+
+
+		.ros {
+			height: 500px;
+			width: 600px;
+			border: 10px solid cyan;
+			position: relative;
+			margin: auto;
+			left: 0px;
+			top: 0px;
+		}
+
+		.upin,
+		.ipin,
+		.apin {
+			position: absolute;
+		}
+
+		.upin {
+			background-color: rosybrown;
+			z-index: 10;
+		}
+
+		.ipin {
+			background-color: gold;
+			top: 100px;
+			left: 100px;
+			z-index: 30;
+		}
+
+		.apin {
+			background-color: darkolivegreen;
+			top: 200px;
+			left: 200px;
+			z-index: 11;
+		}
+
+		/*===========*/
+	</style>
+</head>
+
+<body>
+	<h2>
+		<center><u>RELATIVE</u></center>
+	</h2>
+	<div class="satu"></div>
+	<div class="dua"></div>
+	<div class="tiga"></div>
+	<hr>
+
+	<h2>
+		<center><u>ABSOLUTE</u></center>
+	</h2>
+	<div class="kepala">
+		<div class="sd"></div>
+		<div class="smp"></div>
+		<div class="sma"></div>
+		<div class="smk"></div>
+	</div>
+	<hr>
+
+	<h2>
+		<center><u>FIXED</u></center>
+	</h2>
+	<div class="fix"></div>
+	<p class="kil">Itu Yg Di Atas</p>
+	<hr>
+
+	<h2>
+		<center><u>Z-INDEX</u></center>
+	</h2>
+	<div class="ros">
+		<div class="upin"></div>
+		<div class="ipin"></div>
+		<div class="apin"></div>
+	</div>
+	<hr>
+
+
+</body>
+
+</html>

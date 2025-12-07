@@ -1,0 +1,18 @@
+div {
+	width: 600px;
+	margin: 10px auto;
+	box-sizing: border-box;
+}
+
+.tiga {
+	background-color: lightcoral;
+	padding: 25px;
+	border: 15px solid darkblue;
+	border-left-style: double;
+}
+
+.empat {
+	background-color: lightgoldenrodyellow;
+	padding: 30px;
+	border: 10px dotted red;
+}

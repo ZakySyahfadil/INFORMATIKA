@@ -1,0 +1,99 @@
+.cont {
+	width: 600px;
+	border: 3px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+
+.satu,
+.dua,
+.tiga {
+	height: 100px;
+	width: 100px;
+}
+
+.satu {
+	background-color: lightgreen;
+}
+
+.dua {
+	background-color: lightseagreen;
+	float: right;
+}
+
+.tiga {
+	background-color: lightyellow;
+}
+
+
+.smp {
+	width: 600px;
+	border: 3px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+img {
+	float: left;
+	margin: 5px;
+}
+
+
+.sma {
+	width: 850px;
+	height: 165px;
+	border: 3px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.kotak {
+	width: 80px;
+	height: 80px;
+	background-color: goldenrod;
+	color: whitesmoke;
+	text-align: center;
+	line-height: 80px;
+	font-size: 30px;
+	margin: 2px;
+	float: left;
+}
+
+.clear {
+	clear: left;
+	margin: 3px;
+}
+
+
+.smk {
+	width: 600px;
+	border: 3px solid black;
+	margin: auto;
+	padding: 5px;
+}
+
+.kiri {
+	width: 100px;
+	height: 450px;
+	background-color: red;
+	float: left;
+}
+
+.tengah {
+	width: 400px;
+	height: 450px;
+	background-color: black;
+	float: left;
+}
+
+.kanan {
+	width: 100px;
+	height: 450px;
+	background-color: yellow;
+	float: left;
+}
+
+.bersih {
+	clear: left;
+}
